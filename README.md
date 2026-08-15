@@ -1,3 +1,5 @@
+
+
 # ymc-node-suite-comfyui
 
 ymc 's  nodes for comfyui
@@ -37,7 +39,7 @@ ymc 's  nodes for comfyui
 
 - get more details in [publish_to_comfy.yml](.github/workflows/publish_to_comfy.yml)
 
-- [docs for publishing to comfy registey](https://docs.comfy.org/registry/overview)
+- [docs for publishing to comfy registry](https://docs.comfy.org/registry/overview)
 
 - installed with comfy-cli ? ~~`comfy node registry-install ymc-node-suite-comfyui` ~~ (409,Unclaimed)
 
@@ -72,4 +74,4 @@ MIT
 
 ## todo
 
-todo: add details of feat in markdown file and show node list in image 
+todo: add details of feat in markdown file and show node list in image
